@@ -17,12 +17,21 @@ export const description = (p) =>
     "",
     `Hand-lettered by Daniel Marino. Printed by you, framed by you, ${HUNG[products.indexOf(p) % HUNG.length]}`,
     "",
-    "• Instant download, no shipping",
-    "• Print at home, or send to any print shop",
+    `Every state has a motto, and most people couldn’t tell you theirs. This one puts the ${p.state} motto front and center. Each letter was drawn by hand, then cleaned up so the edges stay sharp at any size. Black on white with plenty of breathing room, so it looks just as good in a sleek modern frame as in a thrift-store find.`,
+    "",
+    "WHAT YOU GET",
+    BONUS[p.abbr] ?? "• One high-resolution PNG file",
     isLandscape(p)
       ? "• 7200×5400 px, 4:3 ratio — prints crisp at 8x6, 12x9, 16x12, or 24x18"
       : "• 5400×7200 px, 3:4 ratio — prints crisp at 6x8, 9x12, 12x16, or 18x24",
-    ...(BONUS[p.abbr] ? [BONUS[p.abbr]] : []),
+    "• Instant download, no shipping",
+    "",
+    "PRINTING TIPS",
+    "• Print at home, or send to any print shop",
+    "• Matte paper or light cardstock looks best",
+    "• Pick a size above and it’ll fill the frame without cropping",
+    "",
+    `A good housewarming, graduation, or just-moved gift, especially for ${p.who} who ended up somewhere else.`,
     "",
     "Digital file only — nothing arrives in the mail.",
     "For personal use only. Please don’t resell or share the file.",
@@ -48,8 +57,8 @@ const HUNG = [
 ];
 
 const BONUS = {
-  ny: "• Two files: English (Ever Upward) and the original Latin (Excelsior)",
-  sc: "• Two files: both of South Carolina’s mottos, Animis Opibusque Parati and Dum Spiro Spero",
+  ny: "• Two PNG files: English (Ever Upward) and the original Latin (Excelsior)",
+  sc: "• Two PNG files: both of South Carolina’s mottos, Animis Opibusque Parati and Dum Spiro Spero",
 };
 
 const VARIANTS = {

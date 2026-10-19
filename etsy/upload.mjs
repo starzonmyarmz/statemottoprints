@@ -9,7 +9,7 @@ import { client } from "./etsy.mjs";
 
 // Bump one of these to push that part of every existing draft again.
 const IMAGE_SET = "lifestyle-v5";
-const COPY_VERSION = "hung-v1";
+const COPY_VERSION = "long-v1";
 const FILE_SET = "named-v1";
 
 const { values: args } = parseArgs({
